@@ -1,0 +1,21 @@
+﻿{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "baseUrl": ".",
+    "paths": {
+      "@activity-platform/contracts": ["packages/contracts/src/index.ts"],
+      "@activity-platform/activity-domain": ["packages/activity-domain/src/index.ts"],
+      "@activity-platform/renderer-schema": ["packages/renderer-schema/src/index.ts"],
+      "@activity-platform/sdk": ["packages/sdk/src/index.ts"]
+    }
+  }
+}

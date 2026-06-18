@@ -1,0 +1,10 @@
+﻿{
+  "files": [],
+  "references": [
+    { "path": "packages/contracts" },
+    { "path": "packages/activity-domain" },
+    { "path": "packages/renderer-schema" },
+    { "path": "packages/sdk" },
+    { "path": "apps/api" }
+  ]
+}

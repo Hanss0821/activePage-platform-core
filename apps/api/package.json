@@ -1,0 +1,15 @@
+﻿{
+  "name": "@activity-platform/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch dist/main.js",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@activity-platform/activity-domain": "0.1.0",
+    "@activity-platform/contracts": "0.1.0",
+    "@activity-platform/renderer-schema": "0.1.0"
+  }
+}

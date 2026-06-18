@@ -1,0 +1,26 @@
+// 字体：组件内直接使用 font-family（D-DIN-PRO-Bold / PingFang HK 等），
+// 不在此 @import 字体文件（仓库未内置 font 二进制，@font-face url 会导致编译失败）
+
+@keyframes heavy-breathe {
+  0% {
+    transform: scale(0.9);
+  }
+  50% {
+    transform: scale(1.0);
+  }
+  100% {
+    transform: scale(0.9);
+  }
+}
+
+@keyframes shine-move {
+  0% {
+    transform: translateX(-150%) skewX(-15deg);
+  }
+  20% {
+    transform: translateX(90%) skewX(-15deg);
+  }
+  100% {
+    transform: translateX(90%) skewX(-15deg);
+  }
+}

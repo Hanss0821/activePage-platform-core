@@ -1,0 +1,15 @@
+﻿{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "declaration": true,
+    "outDir": "dist",
+    "rootDir": "src"
+  },
+  "references": [
+    { "path": "../../packages/contracts" },
+    { "path": "../../packages/activity-domain" },
+    { "path": "../../packages/renderer-schema" }
+  ],
+  "include": ["src/**/*.ts"]
+}
